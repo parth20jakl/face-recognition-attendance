@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+attendance/*
+!attendance/.gitkeep
+
+data/faces/*
+!data/faces/.gitkeep
+
+data/models/*
+!data/models/.gitkeep
+
+data/students.csv
